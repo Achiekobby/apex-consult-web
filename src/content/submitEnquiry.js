@@ -1,10 +1,10 @@
 import { enquiryAcknowledgement, enquiryTypes } from "./enquiry"
 import { services } from "./services"
 
-const destination = "info@apexpoint.com"
+const destination = "johnny@apexpoint.com"
 
 const failureMessage =
-  "The message could not be sent. Try again in a moment, or email info@apexpoint.com directly."
+  "The message could not be sent. Try again in a moment, or email johnny@apexpoint.com directly."
 
 function labelFrom(list, value, key) {
   return list.find((item) => item[key] === value)
@@ -48,7 +48,7 @@ export async function submitEnquiry(enquiry) {
       message: delivered
         ? enquiryAcknowledgement
         : needsActivation
-          ? "The enquiry inbox is not confirmed yet. Email info@apexpoint.com directly, then try this form again after that inbox is confirmed."
+          ? "The enquiry inbox is not confirmed yet. Email johnny@apexpoint.com directly, then try this form again after that inbox is confirmed."
           : failureMessage,
     }
   } catch {

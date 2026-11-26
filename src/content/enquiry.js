@@ -11,9 +11,9 @@ export const enquiryTypes = [
 export const enquiryPages = {
   general: {
     path: "/contact-us",
-    documentTitle: "Contact Apex Point Consult Ltd | Request a Consultation",
+    documentTitle: "Contact Apex Point Solutions | Request a Consultation",
     metaDescription:
-      "Contact Apex Point Consult Ltd about a technology challenge, transformation project, or business opportunity.",
+      "Contact Apex Point Solutions about a technology challenge, transformation project, or business opportunity.",
     eyebrow: "Contact Us",
     title: "Let’s Talk About Your Next Big Idea.",
     summary:
@@ -22,9 +22,9 @@ export const enquiryPages = {
   },
   quotation: {
     path: "/request-quote",
-    documentTitle: "Request a Quote | Apex Point Consult Ltd",
+    documentTitle: "Request a Quote | Apex Point Solutions",
     metaDescription:
-      "Request a quotation from Apex Point Consult Ltd for a proposed technology service.",
+      "Request a quotation from Apex Point Solutions for a proposed technology service.",
     eyebrow: "Contact Us",
     title: "Request a Quote",
     summary:
@@ -33,9 +33,9 @@ export const enquiryPages = {
   },
   consultation: {
     path: "/book-consultation",
-    documentTitle: "Book a Consultation | Apex Point Consult Ltd",
+    documentTitle: "Book a Consultation | Apex Point Solutions",
     metaDescription:
-      "Book a consultation with Apex Point Consult Ltd to discuss a technology challenge.",
+      "Book a consultation with Apex Point Solutions to discuss a technology challenge.",
     eyebrow: "Contact Us",
     title: "Book a Consultation",
     summary:
@@ -45,4 +45,4 @@ export const enquiryPages = {
 }
 
 export const enquiryAcknowledgement =
-  "Thank you for contacting APEX POINT CONSULT LTD. Your enquiry has been sent to info@apexpoint.com. Our team will review it and respond through the contact details you provided."
+  "Thank you for contacting APEX POINT SOLUTIONS. Your enquiry has been sent to johnny@apexpoint.com. Our team will review it and respond through the contact details you provided."

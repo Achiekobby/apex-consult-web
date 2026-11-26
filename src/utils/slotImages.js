@@ -22,10 +22,10 @@
  *   resources/insights-cover     Cover image above the Insights article            ~2100x900
  *   contact/main                 Contact / quote / consultation side panel         ~1200x900
  *
- * Service slugs:  business-consulting, software-development, cloud-managed-services,
- *                 coaching-training, security-systems, governance-cybersecurity
- * Solution slugs: enterprise-applications, digital-payments, business-communications,
- *                 cloud-hosting, cybersecurity, smart-security
+ * Service slugs:  business-consulting, software-development, coaching-training,
+ *                 security-systems, governance-cybersecurity
+ * Solution slugs: enterprise-applications, cloud-hosting, cybersecurity,
+ *                 smart-security
  */
 const modules = import.meta.glob(
   "/src/assets/images/{what-we-do,services,solutions,why-apex,next-steps,about,resources,contact}/*.{png,jpg,jpeg,webp,avif}",

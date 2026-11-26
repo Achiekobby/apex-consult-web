@@ -13,9 +13,7 @@ import NotFoundPage from "./NotFoundPage"
 
 const relatedService = {
   "enterprise-applications": "software-development",
-  "digital-payments": "software-development",
-  "business-communications": "software-development",
-  "cloud-hosting": "cloud-managed-services",
+  "cloud-hosting": "business-consulting",
   cybersecurity: "governance-cybersecurity",
   "smart-security": "security-systems",
 }
@@ -42,7 +40,7 @@ export default function SolutionDetailPage() {
       title={solution.title}
       summary={solution.summary}
       heroContent={<Notice tone="dark">{proposedOfferingNote}</Notice>}
-      documentTitle={`${solution.title} | Apex Point Consult Ltd`}
+      documentTitle={`${solution.title} | Apex Point Solutions`}
       metaDescription={solution.summary}
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Our Solutions", to: "/solutions" }, { label: solution.navLabel }]}
       media={{ name: `solutions/${solution.slug}`, hint: "1600×900 · 16:9" }}

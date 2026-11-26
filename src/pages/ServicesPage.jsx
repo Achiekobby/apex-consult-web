@@ -1,4 +1,4 @@
-import { ArrowRight, Cctv, Check, Cloud, Code, Compass, GraduationCap, ShieldCheck } from "lucide-react"
+import { ArrowRight, Cctv, Check, Code, Compass, GraduationCap, ShieldCheck } from "lucide-react"
 import { Link } from "react-router"
 import CtaBand from "../components/ui/CtaBand"
 import ImageSlot from "../components/ui/ImageSlot"
@@ -11,7 +11,6 @@ import PageFrame from "../layout/PageFrame"
 const icons = {
   "business-consulting": Compass,
   "software-development": Code,
-  "cloud-managed-services": Cloud,
   "coaching-training": GraduationCap,
   "security-systems": Cctv,
   "governance-cybersecurity": ShieldCheck,
@@ -88,8 +87,8 @@ export default function ServicesPage() {
       title="Expertise That Solves Problems. Services That Drive Growth."
       summary="An integrated portfolio of advisory, engineering, infrastructure, security, and learning services for organisations at different stages of digital maturity."
       heroContent={<Notice>{proposedOfferingNote}</Notice>}
-      documentTitle="Technology Consulting, Software Development & Managed IT"
-      metaDescription="Proposed Apex Point services: business consulting, software development, cloud and managed IT, training, security systems, and cybersecurity."
+      documentTitle="Technology Consulting, Software Development & Security Services"
+      metaDescription="Proposed Apex Point services: business consulting, software development, training, security systems, and cybersecurity."
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Our Services" }]}
       media={{ name: "services/overview", hint: "1200×960 · 5:4 landscape" }}
     >

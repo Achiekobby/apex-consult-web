@@ -25,13 +25,13 @@ function SolutionCard({ solution, index }) {
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col p-6 sm:p-8">
-        <h2 className="text-2xl leading-tight font-bold tracking-[-0.03em] text-balance text-navy transition-colors duration-300 group-hover:text-blue">
+      <div className="flex min-h-0 flex-1 flex-col p-5 sm:p-6">
+        <h2 className="text-xl leading-tight font-bold tracking-[-0.03em] text-balance text-navy transition-colors duration-300 group-hover:text-blue lg:text-lg xl:text-xl">
           {solution.title}
         </h2>
-        <p className="mt-3 text-base leading-relaxed text-navy/80">{solution.summary}</p>
+        <p className="mt-3 text-sm leading-relaxed text-navy/80">{solution.summary}</p>
 
-        <div className="mt-6 grid gap-px overflow-hidden rounded border border-navy/10 bg-navy/10 sm:grid-cols-2">
+        <div className="mt-6 grid flex-1 gap-px overflow-hidden rounded border border-navy/10 bg-navy/10 content-start">
           <div className="bg-mist/70 p-4">
             <p className="flex items-center gap-1.5 text-xs font-semibold tracking-[0.14em] text-navy uppercase">
               <AlertCircle aria-hidden="true" className="size-3.5 text-gold" />
@@ -48,8 +48,8 @@ function SolutionCard({ solution, index }) {
           </div>
         </div>
 
-        <div className="mt-6 flex flex-1 items-end justify-between gap-4">
-          <p className="flex items-start gap-2 text-sm leading-snug text-navy/75">
+        <div className="mt-auto flex items-end justify-between gap-4 pt-6">
+          <p className="flex min-h-[3.25rem] items-start gap-2 text-sm leading-snug text-navy/75">
             <Users aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
             <span>
               <span className="sr-only">Suitable for </span>
@@ -74,16 +74,16 @@ export default function SolutionsPage() {
       eyebrow="Our Solutions"
       title="Intelligent Solutions for Real-World Business Needs."
       summary="These categories describe customer problems and intended outcomes. They are proposed offerings, not existing proprietary platforms."
-      documentTitle="Business Technology, Cloud, Payments & Security Solutions"
-      metaDescription="Proposed Apex Point solutions for enterprise applications, digital payments, communications, cloud hosting, cybersecurity, and smart security."
+      documentTitle="Business Technology, Cloud & Security Solutions"
+      metaDescription="Proposed Apex Point solutions for enterprise applications, cloud hosting, cybersecurity, and smart security."
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Our Solutions" }]}
       media={{ name: "solutions/overview", hint: "1200×960 · 5:4 landscape" }}
     >
       <section className="bg-white" aria-label="Solutions">
         <div className="mx-auto max-w-8xl px-4 py-16 sm:px-6 sm:py-24">
-          <ul className="grid gap-6 md:grid-cols-2">
+          <ul className="grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
             {solutions.map((solution, index) => (
-              <Reveal as="li" key={solution.slug} delay={0.06 * (index % 2)}>
+              <Reveal as="li" key={solution.slug} delay={0.06 * (index % 4)} className="h-full">
                 <SolutionCard solution={solution} index={index} />
               </Reveal>
             ))}

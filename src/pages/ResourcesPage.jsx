@@ -38,7 +38,7 @@ export default function ResourcesPage() {
       title="Insights, Knowledge & Ideas to Help Your Business Grow."
       summary="The Apex Point knowledge hub for practical perspectives on technology, transformation, cybersecurity, fintech, and professional skills."
       documentTitle="Technology Insights, Guides & Resources | Apex Point"
-      metaDescription="Insights, news, case studies, downloads, and answers from Apex Point Consult Ltd."
+      metaDescription="Insights, news, case studies, downloads, and answers from Apex Point Solutions."
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Resources" }]}
       media={{ name: "resources/main", hint: "1200×960 · 5:4 landscape" }}
     >

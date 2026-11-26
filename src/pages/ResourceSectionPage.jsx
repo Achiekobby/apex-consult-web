@@ -204,7 +204,7 @@ export default function ResourceSectionPage() {
       eyebrow="Resources"
       title={section.title}
       summary={section.summary}
-      documentTitle={`${section.title} | Apex Point Consult Ltd`}
+      documentTitle={`${section.title} | Apex Point Solutions`}
       metaDescription={section.summary}
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Resources", to: "/resources" }, { label: section.label }]}
     >

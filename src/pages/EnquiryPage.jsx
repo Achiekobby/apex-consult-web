@@ -1,4 +1,4 @@
-import { Clock, MapPin, MessageCircle, Phone, Mail } from "lucide-react"
+import { Clock, MapPin, Mail } from "lucide-react"
 import CalendlyEmbed from "../components/CalendlyEmbed"
 import EnquiryForm from "../components/EnquiryForm"
 import ContactDetailValue from "../components/ui/ContactDetailValue"
@@ -11,9 +11,7 @@ import PageFrame from "../layout/PageFrame"
 
 const detailIcons = {
   "Registered office": MapPin,
-  Telephone: Phone,
   "Business email": Mail,
-  WhatsApp: MessageCircle,
   "Business hours": Clock,
 }
 

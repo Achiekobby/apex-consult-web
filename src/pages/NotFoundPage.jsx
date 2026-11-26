@@ -11,8 +11,8 @@ const links = [
 
 export default function NotFoundPage() {
   usePageMeta(
-    "Page not found | Apex Point Consult Ltd",
-    "The page you requested is not available on the Apex Point Consult Ltd website.",
+    "Page not found | Apex Point Solutions",
+    "The page you requested is not available on the Apex Point Solutions website.",
   )
 
   return (

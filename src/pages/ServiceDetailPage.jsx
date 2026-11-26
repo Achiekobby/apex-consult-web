@@ -27,7 +27,7 @@ export default function ServiceDetailPage() {
       eyebrow="Our Services"
       title={service.title}
       summary={service.headline}
-      documentTitle={`${service.title} | Apex Point Consult Ltd`}
+      documentTitle={`${service.title} | Apex Point Solutions`}
       metaDescription={service.summary}
       breadcrumbs={[{ label: "Home", to: "/" }, { label: "Our Services", to: "/services" }, { label: service.navLabel }]}
       media={{ name: `services/${service.slug}`, hint: "1600×900 · 16:9" }}

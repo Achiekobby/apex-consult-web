@@ -4,9 +4,9 @@ const draftNotice =
 export const legalPages = {
   privacy: {
     path: "/privacy-policy",
-    documentTitle: "Privacy Policy | Apex Point Consult Ltd",
+    documentTitle: "Privacy Policy | Apex Point Solutions",
     metaDescription:
-      "Draft privacy notice for enquiries sent to Apex Point Consult Ltd.",
+      "Draft privacy notice for enquiries sent to Apex Point Solutions.",
     title: "Privacy Policy",
     summary: draftNotice,
     sections: [
@@ -20,21 +20,21 @@ export const legalPages = {
       },
       {
         heading: "Where an enquiry goes",
-        body: "A completed enquiry is emailed to info@apexpoint.com so Apex Point can read it and reply. FormSubmit, the form delivery service used by this site, forwards the message. Sending an enquiry does not by itself create a client contract.",
+        body: "A completed enquiry is emailed to johnny@apexpoint.com so Apex Point can read it and reply. FormSubmit, the form delivery service used by this site, forwards the message. Sending an enquiry does not by itself create a client contract.",
       },
     ],
   },
   terms: {
     path: "/terms-of-use",
-    documentTitle: "Terms of Use | Apex Point Consult Ltd",
+    documentTitle: "Terms of Use | Apex Point Solutions",
     metaDescription:
-      "Draft terms of use for the Apex Point Consult Ltd website.",
+      "Draft terms of use for the Apex Point Solutions website.",
     title: "Terms of Use",
     summary: draftNotice,
     sections: [
       {
         heading: "About this website",
-        body: "This website presents APEX POINT CONSULT LTD, an emerging Ghana-based technology consulting and digital solutions business. Service and solution pages describe proposed offerings unless a page says otherwise.",
+        body: "This website presents APEX POINT SOLUTIONS, an emerging Ghana-based technology consulting and digital solutions business. Service and solution pages describe proposed offerings unless a page says otherwise.",
       },
       {
         heading: "No client engagement is created here",
@@ -48,9 +48,9 @@ export const legalPages = {
   },
   cookies: {
     path: "/cookie-policy",
-    documentTitle: "Cookie Policy | Apex Point Consult Ltd",
+    documentTitle: "Cookie Policy | Apex Point Solutions",
     metaDescription:
-      "Draft cookie notice for the Apex Point Consult Ltd website.",
+      "Draft cookie notice for the Apex Point Solutions website.",
     title: "Cookie Policy",
     summary: draftNotice,
     sections: [

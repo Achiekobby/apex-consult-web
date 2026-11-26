@@ -109,7 +109,7 @@ function MobileNav({ id, onClose, section, onToggleSection, reduceMotion }) {
         <Link to="/" className="relative block h-12 w-52 overflow-hidden" onClick={onClose}>
           <img
             src={logo}
-            alt="Apex Point Consult Ltd"
+            alt="Apex Point Solutions"
             className="absolute top-1/2 w-full -translate-y-1/2"
           />
         </Link>
@@ -270,7 +270,7 @@ export default function Header() {
         <Link to="/" className="relative block h-12 w-52 shrink-0 overflow-hidden" onClick={closeMenus}>
           <img
             src={logo}
-            alt="Apex Point Consult Ltd"
+            alt="Apex Point Solutions"
             className="absolute top-1/2 w-full -translate-y-1/2"
           />
         </Link>

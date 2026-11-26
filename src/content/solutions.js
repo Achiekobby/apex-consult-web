@@ -13,32 +13,6 @@ export const solutions = [
     suitableClients: "SMEs, corporate organisations, and institutions.",
   },
   {
-    slug: "digital-payments",
-    navLabel: "Digital Payments",
-    title: "Digital Payments & Financial Integrations",
-    summary:
-      "Payment and partner integrations, including mobile money and USSD journeys, delivered with authorised providers.",
-    challenge: "Disconnected payment channels and difficult partner integrations.",
-    proposedSolution:
-      "Payment gateway integrations, bank and mobile money connectivity, digital collection channels, USSD payment journeys, and secure API integration with authorised partners.",
-    benefits:
-      "More convenient payment experiences, better reconciliation, and faster service enablement.",
-    suitableClients: "Fintechs, merchants, payment providers, and enterprises.",
-  },
-  {
-    slug: "business-communications",
-    navLabel: "Communications",
-    title: "Business Communications & Customer Engagement",
-    summary:
-      "Hosted voice, IVR, and messaging so customer enquiries are easier to receive and answer.",
-    challenge:
-      "Missed customer enquiries and fragmented business communications.",
-    proposedSolution:
-      "Hosted PBX, virtual call centres, IVR, SMS and USSD applications, and customer engagement integrations.",
-    benefits: "Better reachability, responsiveness, and customer experience.",
-    suitableClients: "Customer service teams, SMEs, and enterprises.",
-  },
-  {
     slug: "cloud-hosting",
     navLabel: "Cloud & Hosting",
     title: "Cloud, Hosting & Business Continuity",

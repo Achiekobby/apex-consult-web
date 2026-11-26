@@ -52,10 +52,10 @@ function SolutionCard({ solution, index }) {
         </span>
       </div>
 
-      <div className="relative z-20 flex flex-1 flex-col p-6 sm:p-7">
+      <div className="relative z-20 flex min-h-0 flex-1 flex-col p-6 sm:p-7">
         <h3 className="text-2xl leading-tight font-bold tracking-[-0.03em] text-balance text-white">{solution.navLabel}</h3>
 
-        <div className="mt-6 space-y-5">
+        <div className="mt-6 flex-1 space-y-5">
           <div>
             <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">The challenge</p>
             <p className="mt-2 text-[0.9375rem] leading-relaxed text-white/80">{solution.challenge}</p>
@@ -69,8 +69,8 @@ function SolutionCard({ solution, index }) {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-1 items-end justify-between gap-4 border-t border-white/15 pt-5">
-          <p className="flex items-start gap-2 text-sm leading-snug text-white/70">
+        <div className="mt-auto flex items-end justify-between gap-4 border-t border-white/15 pt-5">
+          <p className="flex min-h-[3.25rem] items-start gap-2 text-sm leading-snug text-white/70">
             <Users aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
             {solution.suitableClients}
           </p>
@@ -112,9 +112,9 @@ export default function HomeSolutions() {
           intro="These categories describe intended results. Apex Point does not present them as existing proprietary platforms."
         />
 
-        <ul className="mt-14 grid gap-5 sm:mt-16 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        <ul className="mt-14 grid items-stretch gap-5 sm:mt-16 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {solutions.map((solution, index) => (
-            <motion.li key={solution.slug} {...reveal(0.06 * (index % 3))}>
+            <motion.li key={solution.slug} className="h-full" {...reveal(0.06 * (index % 4))}>
               <SolutionCard solution={solution} index={index} />
             </motion.li>
           ))}

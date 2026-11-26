@@ -1,14 +1,14 @@
 export const homePage = {
   documentTitle:
-    "Apex Point Consult Ltd | Technology Consulting & Digital Solutions Ghana",
+    "Apex Point Solutions | Technology Consulting & Digital Solutions Ghana",
   metaDescription:
-    "APEX POINT CONSULT LTD is a Ghana-based technology consulting and digital solutions firm. Explore proposed services across consulting, software, cloud, training, and security.",
-  eyebrow: "APEX POINT CONSULT LTD",
+    "APEX POINT SOLUTIONS is a Ghana-based technology consulting and digital solutions firm. Explore proposed services across consulting, software, cloud, training, and security.",
+  eyebrow: "APEX POINT SOLUTIONS",
   headline: "Empowering Business Through Technology",
   subheadline:
     "Your Partner in Technology Consulting, Digital Innovation & Business Transformation.",
   intro:
-    "At APEX POINT CONSULT LTD, we believe technology should do more than support your business — it should help your business grow. We bring together strategic consulting, software engineering, cloud infrastructure, cybersecurity, digital communications, and professional development to help organisations work smarter, operate securely, and achieve measurable results.",
+    "At APEX POINT SOLUTIONS, we believe technology should do more than support your business — it should help your business grow. We bring together strategic consulting, software engineering, cloud infrastructure, cybersecurity, digital communications, and professional development to help organisations work smarter, operate securely, and achieve measurable results.",
   welcomeTitle: "Technology Expertise. Practical Solutions. Lasting Value.",
   welcome:
     "Technology is changing how businesses operate, compete, and serve customers. Navigating that change requires more than technical expertise — it requires the right strategy, dependable execution, and a partner who understands the business. Apex Point brings a business-first approach to technology consulting and solution delivery, informed by more than 20 years of its founder’s professional experience across telecoms, banking technology, fintech, and enterprise transformation.",
@@ -31,7 +31,7 @@ export const homePage = {
     {
       verb: "Operate",
       summary: "Cloud, hosting, infrastructure, and managed IT support.",
-      to: "/services/cloud-managed-services",
+      to: "/solutions/cloud-hosting",
     },
     {
       verb: "Protect",

@@ -41,25 +41,6 @@ export const services = [
       "",
   },
   {
-    slug: "cloud-managed-services",
-    navLabel: "Cloud & Managed IT",
-    title: "Cloud Hosting, Infrastructure & Managed IT",
-    headline: "Reliable Infrastructure. Seamless Operations. Business Continuity.",
-    summary:
-      "Cloud, hosting, networks, and managed support for organisations that need steadier operations.",
-    offerings: [
-      "IT infrastructure, networks, and data-centre services",
-      "Cloud architecture, migration, hosting, and optimisation",
-      "Website, business email, USSD, and SMS gateway application hosting",
-      "Hosted IVR, virtual PBX / IP-PBX, and business communications",
-      "Backup, disaster recovery, and business continuity",
-      "Managed IT support, monitoring, maintenance, and service management",
-    ],
-    benefits:
-      "Greater availability, resilience, flexibility, and support predictability.",
-  },
-
-  {
     slug: "security-systems",
     navLabel: "Security Systems",
     title: "Security Systems & Solutions",

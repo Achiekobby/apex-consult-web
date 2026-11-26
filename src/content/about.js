@@ -1,11 +1,11 @@
 export const aboutPage = {
   documentTitle: "About Apex Point | Our Story, Mission & IMPACT Values",
   metaDescription:
-    "Apex Point Consult Ltd is an emerging Ghana-based technology consulting firm. Read the company story, mission, vision, and IMPACT values.",
+    "Apex Point Solutions is an emerging Ghana-based technology consulting firm. Read the company story, mission, vision, and IMPACT values.",
   eyebrow: "About Us",
   title: "Driven by Purpose. Powered by Expertise. Committed to Your Growth.",
   summary:
-    "APEX POINT CONSULT LTD is an emerging Ghana-based integrated technology consulting and digital solutions company. It helps organisations turn technology challenges into growth opportunities.",
+    "APEX POINT SOLUTIONS is an emerging Ghana-based integrated technology consulting and digital solutions company. It helps organisations turn technology challenges into growth opportunities.",
   whoWeAre:
     "The intended delivery model brings together business analysts, architects, software specialists, infrastructure professionals, cybersecurity advisers, project leaders, and qualified partners according to client needs.",
   storyTitle: "Built on Experience. Inspired by Possibility.",
