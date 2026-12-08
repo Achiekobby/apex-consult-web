@@ -16,7 +16,7 @@ export const proposedOfferingNote =
 
 export const contactDetails = [
   { label: "Registered office", value: "Accra, Ghana" },
-  { label: "Business email", value: "johnny@apexpoint.com", href: "mailto:johnny@apexpoint.com" },
+  { label: "Business email", value: "johnny@apexpointgh.com", href: "mailto:johnny@apexpointgh.com" },
   { label: "Business hours", value: "9:00 AM - 5:00 PM GMT" },
 ]
 
