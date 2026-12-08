@@ -54,7 +54,7 @@ export const faqs = [
   {
     question: "Can I request a consultation?",
     answer:
-      "Yes. Use the contact form to describe your challenge and preferred contact details.",
+      "Yes. Use the contact page to choose a time for a conversation.",
   },
   {
     question: "Do you offer training?",

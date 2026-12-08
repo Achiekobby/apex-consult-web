@@ -12,15 +12,15 @@ export const legalPages = {
     sections: [
       {
         heading: "Who this notice is for",
-        body: "This draft describes how the public website handles information that visitors submit through an enquiry form. It will be replaced when management approves the company’s privacy notice.",
+        body: "This draft describes how the public website handles information when a visitor books a meeting. It will be replaced when management approves the company’s privacy notice.",
       },
       {
-        heading: "Information the form asks for",
-        body: "Full name, organisation, business email, telephone or WhatsApp, service of interest, enquiry type, project description, and an optional budget or timeline. The privacy consent checkbox is required before a message can be submitted.",
+        heading: "Information the booking asks for",
+        body: "The scheduler asks for the name, email address, and any other details required to confirm the meeting. Those details are entered on the Calendly booking page.",
       },
       {
-        heading: "Where an enquiry goes",
-        body: "A completed enquiry is emailed to johnny@apexpoint.com so Apex Point can read it and reply. FormSubmit, the form delivery service used by this site, forwards the message. Sending an enquiry does not by itself create a client contract.",
+        heading: "Where a booking goes",
+        body: "Calendly handles the booking and sends the confirmation. Apex Point receives the meeting through its Calendly account. Booking a time does not by itself create a client contract.",
       },
     ],
   },
@@ -38,7 +38,7 @@ export const legalPages = {
       },
       {
         heading: "No client engagement is created here",
-        body: "Browsing the site, or sending an enquiry, does not create a contract. Scope, fees, and responsibilities are agreed separately.",
+        body: "Browsing the site, or booking a meeting, does not create a contract. Scope, fees, and responsibilities are agreed separately.",
       },
       {
         heading: "Accuracy",
@@ -56,7 +56,7 @@ export const legalPages = {
     sections: [
       {
         heading: "Current use",
-        body: "This public site does not set analytics or advertising cookies. A browser may still store its own settings, such as a preference you choose later.",
+        body: "This public site does not set analytics or advertising cookies. The meeting scheduler on the contact, quote, and consultation pages is provided by Calendly, which may set its own cookies when that scheduler loads. A browser may still store its own settings, such as a preference you choose later.",
       },
       {
         heading: "If analytics are added",
